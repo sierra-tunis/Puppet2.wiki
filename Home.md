@@ -1,5 +1,9 @@
-Welcome to the Puppet2 wiki!
+# Puppet 2 wiki
 
----TUTORIAL---
 
-under construction
+## ---TUTORIAL---
+### Game Objects
+### Graphics
+### Connectors, Constraints & Collisions
+### Debug
+### Other
